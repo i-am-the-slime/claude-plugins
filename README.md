@@ -2,12 +2,11 @@
 
 Claude Code plugin marketplace by i-am-the-slime.
 
-## Add this marketplace
+## Markgraf has moved
 
+The Markgraf skill now lives in the official marketplace, which every Markgraf release updates:
+
+```sh
+claude plugin marketplace add markgrafhq/skills
+claude plugin install markgraf@markgraf
 ```
-/plugin marketplace add i-am-the-slime/claude-plugins
-```
-
-## Plugins
-
-- **markgraf** — authoring rules and grammar for the Markgraf animation language. `/plugin install markgraf@i-am-the-slime`

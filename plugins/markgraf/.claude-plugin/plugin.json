@@ -1,8 +1,0 @@
-{
-  "name": "markgraf",
-  "description": "Authoring rules and grammar for the Markgraf animation language",
-  "version": "0.1.6",
-  "author": {
-    "name": "Mark Eibes"
-  }
-}

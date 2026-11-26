@@ -5,11 +5,5 @@
     "email": "mark.eibes@googlemail.com"
   },
   "description": "Skills, agents, and commands by i-am-the-slime",
-  "plugins": [
-    {
-      "name": "markgraf",
-      "source": "./plugins/markgraf",
-      "description": "Authoring rules and grammar for the Markgraf animation language"
-    }
-  ]
+  "plugins": []
 }
